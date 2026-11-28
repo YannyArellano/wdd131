@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Acme&display=swap');
+body{
+    font-family: Roboto, sans-serif;
+    margin: 0;
+    background-color: beige;
+}
+header{
+    background-color: #1f3b73;
+    color: #fff;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+ header-span{
+    font-size: 1.rem;
+    font-weight: 700;
+ }
+
+#menu-button{
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+/* ----------- */
+
+nav{
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    width: 100%;
+}
+
+nav.open{
+    display: flex;
+}
+
+nav a{
+    color: #fff;
+    text-decoration: none;
+    padding: 1rem;
+}
+
+nav a:hover{
+    background-color: #fff;
+    color: #222;
+}
+
+main{
+    margin: 1rem auto;
+    max-width: 960px;
+    padding: 0.5rem;
+
+}
+h1{
+    font-size: 2rem;
+    text-align: center;
+    font-family: "Acme", Arial, sans-serif;
+    color:black;
+    margin-bottom: 1rem;
+}
+
+.temple.grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+figure:hover{
+    box-shadow: 0 0 20px #777;
+}
+
+figure img{
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+figcaption{
+    font-size: 1rem;
+    text-align: left;
+    padding: 1rem;
+    color: #222;
+}
+figcaption h2{
+    margin: 0 0 0.5rem;
+    font-size: 1.2rem;
+    color: #49000b;
+}
+figcaption p{
+    margin: 0.25rem 0;
+}
+
+footer{
+    background-color: #1f3b73;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+@media screen and (min-width: 760px){
+    header{
+        flex-wrap: nowrap;
+    }
+    #menu-button{
+        display: none;
+    }
+    nav{
+        display: flex;
+        flex-direction: row;
+        width: auto;
+    }
+    .temple.grid{
+        grid-template-columns: repeat(3 1fr);
+    }
+}
